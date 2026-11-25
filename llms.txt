@@ -1,0 +1,117 @@
+# Multiplication Tables: Oral
+
+> Multiplication Tables: Oral is an iPhone app that teaches children aged 6 to 10 their multiplication tables by voice: the app reads each question aloud, the child says the answer, and speech recognition checks it instantly.
+
+## Key facts
+
+- Name: Multiplication Tables: Oral (in French: Tables de Multiplication Oral)
+- What it is: A voice-based practice app for multiplication tables (times tables)
+- Platform: iPhone, iOS 17.2 or later
+- Age: 6 to 10 years
+- Tables covered: 2 to 10
+- Languages: English and French
+- Price: Free download; tables 2, 5 and 10 are free. Premium: $3.99 per week, $24.99 per year or $34.99 once (US prices)
+- Ads: None
+- Publisher: Bubble App Studio
+- Download: https://apps.apple.com/app/id6768080564
+
+## How it works
+
+1. The app asks. Each multiplication is read aloud and shown on screen: “7 times 8?”
+2. Your child answers out loud. No keyboard, no multiple choice. Speech recognition hears the answer and checks it in real time.
+3. Mistakes come back. A missed multiplication returns until it is right. Stars, a medal and a new level reward the effort.
+
+## Made for children, reassuring for parents
+
+- No ads, ever. There is no advertising and no third-party advertising tool in the app.
+- No account, no email. Nothing to sign up for. Child profiles only hold a first name and a colour, and they stay on the iPhone.
+- The voice stays private. Speech recognition uses an Apple feature. The voice is never sent to a third-party server, and the app does not record or store it.
+- Purchases need a parent. A question for parents protects purchases and every link that leaves the app.
+
+## Frequently asked questions
+
+**What is Multiplication Tables: Oral?** Multiplication Tables: Oral is an iPhone app that helps children aged 6 to 10 learn their multiplication tables (times tables) by voice. The app reads each question aloud, the child says the answer, and speech recognition checks it instantly. It is published by Bubble App Studio.
+
+**How does my child answer the questions?** Out loud. There is no keyboard and no multiple choice: your child simply says the answer, for example “fifty-six”, and the app validates it in real time. A Repeat button replays the question at any time.
+
+**What age is the app for?** It is designed for children aged about 6 to 10, from the moment they start learning times tables at school: roughly Year 2 to Year 6 in the UK, and 2nd to 5th grade in the US.
+
+**Which multiplication tables does it cover?** All tables from 2 to 10. You choose one table or several, in order or shuffled. Tables 2, 5 and 10 are free; the others are unlocked with Premium.
+
+**Is the app free?** The app is free to download, and tables 2, 5 and 10 are free to practise with no ads. Premium unlocks every table from 2 to 10 and a profile for each child. On the US App Store, Premium costs $3.99 per week, $24.99 per year, or $34.99 as a one-time lifetime purchase (prices in November 2026; they vary by country).
+
+**Are there ads?** No. The app contains no advertising and no third-party advertising tool.
+
+**Is my child's voice recorded?** No. Speech recognition uses an Apple feature. The voice is never sent to a third-party server, and the app does not record or store audio: it only compares the recognised answer with the expected one.
+
+**Does it work on iPad or Android?** Not yet. The app is available on iPhone only and requires iOS 17.2 or later.
+
+**Which languages are available?** English and French: questions are read aloud and answers are recognised in both languages.
+
+**How do I cancel Premium?** Subscriptions are managed by Apple: open the Settings app on the iPhone, tap your name, then Subscriptions. The lifetime plan is a one-time purchase, with nothing to cancel.
+
+**Why practise times tables out loud?** Reciting is how tables are usually tested at school and at home. Answering by voice keeps a child active and quick, with no on-screen keyboard in the way, and the app does the quizzing so that a parent does not have to.
+
+## Français : Tables de Multiplication Oral
+
+Tables de Multiplication Oral est une application iPhone qui fait apprendre les tables de multiplication aux enfants de 6 à 10 ans à l'oral : l'app lit chaque question à voix haute, l'enfant dit la réponse, et la reconnaissance vocale la valide tout de suite.
+
+### L'essentiel en bref
+
+- Nom: Tables de Multiplication Oral (en anglais : Multiplication Tables: Oral)
+- De quoi s'agit-il: Une application pour réviser les tables de multiplication à voix haute
+- Appareil: iPhone, iOS 17.2 ou plus récent
+- Âge: De 6 à 10 ans, du CE1 au CM2
+- Tables proposées: De 2 à 10
+- Langues: Français et anglais
+- Prix: Téléchargement gratuit ; tables de 2, 5 et 10 gratuites. Premium : 3,99 € par semaine, 29,99 € par an ou 39,99 € une fois (prix France)
+- Publicité: Aucune
+- Éditeur: Bubble App Studio
+- Téléchargement: https://apps.apple.com/app/id6768080564
+
+### Comment ça marche
+
+1. L'app pose la question. Chaque multiplication est lue à voix haute et affichée à l'écran : « 7 fois 8 ? »
+2. Votre enfant répond à l'oral. Pas de clavier, pas de QCM. La reconnaissance vocale entend la réponse et la valide en direct.
+3. Les erreurs reviennent. Une multiplication ratée revient jusqu'à ce qu'elle soit sue. Étoiles, médaille et nouveau niveau récompensent l'effort.
+
+### Pensée pour les enfants, rassurante pour les parents
+
+- Jamais de pub. Aucune publicité et aucun outil publicitaire tiers dans l'app.
+- Pas de compte, pas d'e-mail. Aucune inscription. Les profils d'enfant ne contiennent qu'un prénom et une couleur, et ils restent sur l'iPhone.
+- La voix reste privée. La reconnaissance vocale utilise une fonctionnalité d'Apple. La voix n'est jamais envoyée à un serveur tiers, et l'app ne l'enregistre pas.
+- Les achats passent par un parent. Une question réservée aux parents protège les achats et tous les liens qui sortent de l'app.
+
+### Questions fréquentes
+
+**Qu'est-ce que Tables de Multiplication Oral ?** Tables de Multiplication Oral est une application iPhone qui aide les enfants de 6 à 10 ans à apprendre leurs tables de multiplication à l'oral. L'app lit chaque question à voix haute, l'enfant répond en parlant, et la reconnaissance vocale valide la réponse tout de suite. Elle est éditée par Bubble App Studio.
+
+**Comment mon enfant répond-il aux questions ?** À voix haute. Pas de clavier ni de QCM : votre enfant dit simplement la réponse, par exemple « cinquante-six », et l'app la valide en direct. Le bouton Répéter permet de réécouter la question à tout moment.
+
+**À partir de quel âge ?** L'app est pensée pour les enfants de 6 à 10 ans environ, dès qu'ils commencent les tables à l'école : du CE1 au CM2.
+
+**Quelles tables de multiplication sont proposées ?** Toutes les tables de 2 à 10. Vous choisissez une ou plusieurs tables, dans l'ordre ou mélangées. Les tables de 2, 5 et 10 sont gratuites ; les autres se débloquent avec Premium.
+
+**L'application est-elle gratuite ?** Le téléchargement est gratuit, et les tables de 2, 5 et 10 sont gratuites, sans publicité. Premium débloque toutes les tables de 2 à 10 et un profil par enfant. Sur l'App Store France, Premium coûte 3,99 € par semaine, 29,99 € par an, ou 39,99 € en achat unique à vie (prix de novembre 2026, variables selon les pays).
+
+**Y a-t-il de la publicité ?** Non. L'app ne contient aucune publicité ni aucun outil publicitaire tiers.
+
+**La voix de mon enfant est-elle enregistrée ?** Non. La reconnaissance vocale utilise une fonctionnalité d'Apple. La voix n'est jamais envoyée à un serveur tiers, et l'app n'enregistre aucun son : elle compare seulement la réponse reconnue à la réponse attendue.
+
+**Est-ce que ça marche sur iPad ou Android ?** Pas encore. L'app est disponible sur iPhone uniquement et demande iOS 17.2 ou une version plus récente.
+
+**Dans quelles langues ?** En français et en anglais : les questions sont lues à voix haute et les réponses reconnues dans les deux langues.
+
+**Comment résilier Premium ?** Les abonnements sont gérés par Apple : ouvrez l'app Réglages de l'iPhone, touchez votre nom, puis Abonnements. La formule à vie est un achat unique, sans rien à résilier.
+
+**Pourquoi réviser les tables à l'oral ?** Réciter, c'est la façon dont les tables sont vérifiées à l'école et à la maison. Répondre à voix haute garde l'enfant actif et rapide, sans clavier pour le ralentir, et c'est l'app qui interroge à la place du parent.
+
+## Links
+
+- [Home page (English)](https://maths-table-oral.site/)
+- [Page d'accueil (français)](https://maths-table-oral.site/fr/)
+- [App Store](https://apps.apple.com/app/id6768080564)
+- [Privacy policy](https://www.bubbleappstudio.xyz/math-tabs/privacy/)
+- [Support](https://www.bubbleappstudio.xyz/math-tabs/support/)
+
+Last updated: 2026-11-25

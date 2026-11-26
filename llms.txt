@@ -106,12 +106,24 @@ Tables de Multiplication Oral est une application iPhone qui fait apprendre les 
 
 **Pourquoi réviser les tables à l'oral ?** Réciter, c'est la façon dont les tables sont vérifiées à l'école et à la maison. Répondre à voix haute garde l'enfant actif et rapide, sans clavier pour le ralentir, et c'est l'app qui interroge à la place du parent.
 
+## Blog
+
+- [7 Times Table: 5 Tricks to Finally Remember It](https://maths-table-oral.site/blog/7-times-table-tricks/): Only four multiplications in the 7 times table are really new. Five tricks to remember them, from doubling to the famous 5, 6, 7, 8.
+- [How to Learn Times Tables: A Method That Works](https://maths-table-oral.site/blog/how-to-learn-times-tables/): Easy tables first, ten minutes a day, answers said out loud and mistakes asked again: the routine that makes times tables stick.
+
+## Blog (français)
+
+- [Table de 7 : 5 astuces pour la retenir enfin](https://maths-table-oral.site/fr/blog/table-de-7-astuces/): Seules quatre multiplications de la table de 7 sont vraiment nouvelles. Cinq astuces pour les retenir, des doubles au fameux 5, 6, 7, 8.
+- [Comment apprendre les tables de multiplication facilement](https://maths-table-oral.site/fr/blog/comment-apprendre-les-tables-de-multiplication/): Les tables faciles d'abord, dix minutes par jour, des réponses dites à voix haute et des erreurs reposées : la routine qui fait rentrer les tables.
+
 ## Links
 
 - [Home page (English)](https://maths-table-oral.site/)
 - [Page d'accueil (français)](https://maths-table-oral.site/fr/)
+- [Blog (English)](https://maths-table-oral.site/blog/)
+- [Blog (français)](https://maths-table-oral.site/fr/blog/)
 - [App Store](https://apps.apple.com/app/id6768080564)
 - [Privacy policy](https://www.bubbleappstudio.xyz/math-tabs/privacy/)
 - [Support](https://www.bubbleappstudio.xyz/math-tabs/support/)
 
-Last updated: 2026-11-25
+Last updated: 2026-11-26

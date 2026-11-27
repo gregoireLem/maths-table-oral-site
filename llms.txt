@@ -108,11 +108,13 @@ Tables de Multiplication Oral est une application iPhone qui fait apprendre les 
 
 ## Blog
 
+- [9 Times Table: The Finger Trick and 3 More Shortcuts](https://maths-table-oral.site/blog/9-times-table-finger-trick/): The 9 times table is the one with the most shortcuts. The finger trick step by step, and three patterns that give every answer.
 - [7 Times Table: 5 Tricks to Finally Remember It](https://maths-table-oral.site/blog/7-times-table-tricks/): Only four multiplications in the 7 times table are really new. Five tricks to remember them, from doubling to the famous 5, 6, 7, 8.
 - [How to Learn Times Tables: A Method That Works](https://maths-table-oral.site/blog/how-to-learn-times-tables/): Easy tables first, ten minutes a day, answers said out loud and mistakes asked again: the routine that makes times tables stick.
 
 ## Blog (français)
 
+- [Table de 9 : l'astuce des doigts et 3 autres méthodes](https://maths-table-oral.site/fr/blog/table-de-9-astuce-des-doigts/): La table de 9 est celle qui a le plus de raccourcis. L'astuce des doigts pas à pas, et trois régularités qui donnent tous les résultats.
 - [Table de 7 : 5 astuces pour la retenir enfin](https://maths-table-oral.site/fr/blog/table-de-7-astuces/): Seules quatre multiplications de la table de 7 sont vraiment nouvelles. Cinq astuces pour les retenir, des doubles au fameux 5, 6, 7, 8.
 - [Comment apprendre les tables de multiplication facilement](https://maths-table-oral.site/fr/blog/comment-apprendre-les-tables-de-multiplication/): Les tables faciles d'abord, dix minutes par jour, des réponses dites à voix haute et des erreurs reposées : la routine qui fait rentrer les tables.
 
@@ -126,4 +128,4 @@ Tables de Multiplication Oral est une application iPhone qui fait apprendre les 
 - [Privacy policy](https://www.bubbleappstudio.xyz/math-tabs/privacy/)
 - [Support](https://www.bubbleappstudio.xyz/math-tabs/support/)
 
-Last updated: 2026-11-26
+Last updated: 2026-11-27

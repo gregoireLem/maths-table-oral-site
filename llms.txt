@@ -108,6 +108,7 @@ Tables de Multiplication Oral est une application iPhone qui fait apprendre les 
 
 ## Blog
 
+- [4 Times Table: Double Twice, Plus 4 Tricks](https://maths-table-oral.site/blog/4-times-table-tricks/): Multiplying by 4 is doubling twice. That shortcut and four others cover every line of the 4 times table.
 - [6 Times Table: Double the 3s, Plus 4 More Tricks](https://maths-table-oral.site/blog/6-times-table-tricks/): Every line of the 6 times table is the double of the same line in the 3 times table. That shortcut and four others leave only three lines to learn.
 - [8 Times Table: Double Three Times, Plus 4 Tricks](https://maths-table-oral.site/blog/8-times-table-tricks/): Multiplying by 8 is doubling three times. That shortcut and four others cover every line of the 8 times table.
 - [Which Times Tables to Learn First? The Best Order](https://maths-table-oral.site/blog/times-tables-order/): Start with 2, 10 and 5, then 4 and 8, 3 and 6, 9, and finish with 7. Each table leaves fewer new multiplications than the one before.
@@ -117,6 +118,7 @@ Tables de Multiplication Oral est une application iPhone qui fait apprendre les 
 
 ## Blog (français)
 
+- [Table de 4 : doubler deux fois, et 4 astuces](https://maths-table-oral.site/fr/blog/table-de-4-astuces/): Multiplier par 4, c'est doubler deux fois. Ce raccourci et quatre autres permettent de retrouver chaque ligne de la table de 4.
 - [Table de 6 : le double de la table de 3, et 4 astuces](https://maths-table-oral.site/fr/blog/table-de-6-astuces/): Chaque ligne de la table de 6 est le double de la même ligne de la table de 3. Ce raccourci et quatre autres ne laissent que trois lignes à apprendre.
 - [Table de 8 : doubler trois fois, et 4 autres astuces](https://maths-table-oral.site/fr/blog/table-de-8-astuces/): Multiplier par 8, c'est doubler trois fois. Ce raccourci et quatre autres couvrent toutes les lignes de la table de 8.
 - [Dans quel ordre apprendre les tables de multiplication ?](https://maths-table-oral.site/fr/blog/ordre-apprendre-tables-de-multiplication/): Commencez par 2, 10 et 5, puis 4 et 8, 3 et 6, 9, et terminez par 7. Chaque table laisse moins de multiplications nouvelles que la précédente.
@@ -134,4 +136,4 @@ Tables de Multiplication Oral est une application iPhone qui fait apprendre les 
 - [Privacy policy](https://www.bubbleappstudio.xyz/math-tabs/privacy/)
 - [Support](https://www.bubbleappstudio.xyz/math-tabs/support/)
 
-Last updated: 2026-11-30
+Last updated: 2026-12-01

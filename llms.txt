@@ -108,6 +108,7 @@ Tables de Multiplication Oral est une application iPhone qui fait apprendre les 
 
 ## Blog
 
+- [3 Times Table: Double Plus Once, and 4 Tricks](https://maths-table-oral.site/blog/3-times-table-tricks/): Multiplying by 3 is doubling, then adding the number once more. That shortcut, a digit check and a hook for each new line cover the whole 3 times table.
 - [The 10 Hardest Times Tables Facts and a Trick for Each](https://maths-table-oral.site/blog/hardest-times-tables/): The hard part of the times tables is ten facts, from 6 × 6 to 9 × 9. Here is one hook for each and a way to practise only those.
 - [4 Times Table: Double Twice, Plus 4 Tricks](https://maths-table-oral.site/blog/4-times-table-tricks/): Multiplying by 4 is doubling twice. That shortcut and four others cover every line of the 4 times table.
 - [6 Times Table: Double the 3s, Plus 4 More Tricks](https://maths-table-oral.site/blog/6-times-table-tricks/): Every line of the 6 times table is the double of the same line in the 3 times table. That shortcut and four others leave only three lines to learn.
@@ -119,6 +120,7 @@ Tables de Multiplication Oral est une application iPhone qui fait apprendre les 
 
 ## Blog (français)
 
+- [Table de 3 : le double plus une fois, et 4 astuces](https://maths-table-oral.site/fr/blog/table-de-3-astuces/): Multiplier par 3, c'est doubler puis ajouter le nombre une fois. Ce raccourci, un contrôle par les chiffres et un repère par ligne nouvelle suffisent pour toute la table de 3.
 - [Les 10 multiplications les plus difficiles et leurs astuces](https://maths-table-oral.site/fr/blog/multiplications-les-plus-difficiles/): Le plus dur des tables tient en dix multiplications, de 6 × 6 à 9 × 9. Une astuce pour chacune, et une façon de ne réviser que celles-là.
 - [Table de 4 : doubler deux fois, et 4 astuces](https://maths-table-oral.site/fr/blog/table-de-4-astuces/): Multiplier par 4, c'est doubler deux fois. Ce raccourci et quatre autres permettent de retrouver chaque ligne de la table de 4.
 - [Table de 6 : le double de la table de 3, et 4 astuces](https://maths-table-oral.site/fr/blog/table-de-6-astuces/): Chaque ligne de la table de 6 est le double de la même ligne de la table de 3. Ce raccourci et quatre autres ne laissent que trois lignes à apprendre.
@@ -138,4 +140,4 @@ Tables de Multiplication Oral est une application iPhone qui fait apprendre les 
 - [Privacy policy](https://www.bubbleappstudio.xyz/math-tabs/privacy/)
 - [Support](https://www.bubbleappstudio.xyz/math-tabs/support/)
 
-Last updated: 2026-12-02
+Last updated: 2026-12-03

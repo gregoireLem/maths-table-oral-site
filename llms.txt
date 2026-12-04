@@ -108,6 +108,7 @@ Tables de Multiplication Oral est une application iPhone qui fait apprendre les 
 
 ## Blog
 
+- [Why Saying Times Tables Out Loud Helps Them Stick](https://maths-table-oral.site/blog/learn-times-tables-out-loud/): A word said aloud is remembered better than a word read silently. Here is what that means for times tables, and how to quiz out loud at home.
 - [3 Times Table: Double Plus Once, and 4 Tricks](https://maths-table-oral.site/blog/3-times-table-tricks/): Multiplying by 3 is doubling, then adding the number once more. That shortcut, a digit check and a hook for each new line cover the whole 3 times table.
 - [The 10 Hardest Times Tables Facts and a Trick for Each](https://maths-table-oral.site/blog/hardest-times-tables/): The hard part of the times tables is ten facts, from 6 × 6 to 9 × 9. Here is one hook for each and a way to practise only those.
 - [4 Times Table: Double Twice, Plus 4 Tricks](https://maths-table-oral.site/blog/4-times-table-tricks/): Multiplying by 4 is doubling twice. That shortcut and four others cover every line of the 4 times table.
@@ -120,6 +121,7 @@ Tables de Multiplication Oral est une application iPhone qui fait apprendre les 
 
 ## Blog (français)
 
+- [Réciter ses tables à voix haute : pourquoi ça marche](https://maths-table-oral.site/fr/blog/reciter-tables-de-multiplication-a-voix-haute/): Un mot dit à voix haute se retient mieux qu'un mot lu en silence. Ce que cela change pour les tables, et comment interroger à l'oral à la maison.
 - [Table de 3 : le double plus une fois, et 4 astuces](https://maths-table-oral.site/fr/blog/table-de-3-astuces/): Multiplier par 3, c'est doubler puis ajouter le nombre une fois. Ce raccourci, un contrôle par les chiffres et un repère par ligne nouvelle suffisent pour toute la table de 3.
 - [Les 10 multiplications les plus difficiles et leurs astuces](https://maths-table-oral.site/fr/blog/multiplications-les-plus-difficiles/): Le plus dur des tables tient en dix multiplications, de 6 × 6 à 9 × 9. Une astuce pour chacune, et une façon de ne réviser que celles-là.
 - [Table de 4 : doubler deux fois, et 4 astuces](https://maths-table-oral.site/fr/blog/table-de-4-astuces/): Multiplier par 4, c'est doubler deux fois. Ce raccourci et quatre autres permettent de retrouver chaque ligne de la table de 4.
@@ -140,4 +142,4 @@ Tables de Multiplication Oral est une application iPhone qui fait apprendre les 
 - [Privacy policy](https://www.bubbleappstudio.xyz/math-tabs/privacy/)
 - [Support](https://www.bubbleappstudio.xyz/math-tabs/support/)
 
-Last updated: 2026-12-03
+Last updated: 2026-12-04

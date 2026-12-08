@@ -108,6 +108,7 @@ Tables de Multiplication Oral est une application iPhone qui fait apprendre les 
 
 ## Blog
 
+- [How Long Should a Child Practise Times Tables Each Day?](https://maths-table-oral.site/blog/how-long-to-practise-times-tables/): Five to ten minutes a day, five or six days a week, does more for times tables than one long session. Here is why, with a sample week.
 - [3 × 7 = 7 × 3: 36 Times Tables Facts to Learn, Not 64](https://maths-table-oral.site/blog/commutative-property-multiplication-for-kids/): 3 × 7 and 7 × 3 give the same answer. Shown with rows and columns, this one rule brings the times tables from 64 facts down to 36.
 - [Square Numbers: 6×6, 7×7, 8×8 and 9×9 Made Easy](https://maths-table-oral.site/blog/square-numbers-times-tables/): The squares, from 2 × 2 to 10 × 10, are landmarks in the times tables. One hook for each, the pattern that links them, and how each one gives a neighbouring fact.
 - [2, 5 and 10 Times Tables: The Easy Way to Start](https://maths-table-oral.site/blog/2-5-10-times-tables/): Double for the 2s, write a zero for the 10s, take half of ten times for the 5s. Three ideas cover the three easiest tables, and each has a quick check.
@@ -124,6 +125,7 @@ Tables de Multiplication Oral est une application iPhone qui fait apprendre les 
 
 ## Blog (français)
 
+- [Combien de temps réviser les tables chaque jour ?](https://maths-table-oral.site/fr/blog/combien-de-temps-reviser-les-tables/): Cinq à dix minutes par jour, cinq ou six jours par semaine, font plus pour les tables qu'une longue séance. Voici pourquoi, avec une semaine type.
 - [3 × 7 = 7 × 3 : 36 multiplications à apprendre au lieu de 64](https://maths-table-oral.site/fr/blog/commutativite-multiplication-expliquee/): 3 × 7 et 7 × 3 donnent le même résultat. Montrée avec des rangées et des colonnes, cette seule règle fait passer les tables de 64 multiplications à 36.
 - [Les carrés : 6×6, 7×7, 8×8 et 9×9 sans hésiter](https://maths-table-oral.site/fr/blog/carres-table-de-multiplication/): Les carrés, de 2 × 2 à 10 × 10, sont des points d'appui dans les tables. Un repère pour chacun, la régularité qui les relie, et le voisin que chacun permet de retrouver.
 - [Tables de 2, 5 et 10 : les astuces pour bien démarrer](https://maths-table-oral.site/fr/blog/tables-de-2-5-10-astuces/): Doubler pour la table de 2, écrire un zéro pour la table de 10, prendre la moitié de dix fois pour la table de 5 : trois idées, et un contrôle rapide pour chacune.
@@ -148,4 +150,4 @@ Tables de Multiplication Oral est une application iPhone qui fait apprendre les 
 - [Privacy policy](https://www.bubbleappstudio.xyz/math-tabs/privacy/)
 - [Support](https://www.bubbleappstudio.xyz/math-tabs/support/)
 
-Last updated: 2026-12-07
+Last updated: 2026-12-08
